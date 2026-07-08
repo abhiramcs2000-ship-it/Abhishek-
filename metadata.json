@@ -1,0 +1,6 @@
+{
+  "name": "ExamAI",
+  "description": "An all-in-one AI-powered Study Assistant and Exam Preparation platform featuring smart summaries, notes generation, paper analysis, flashcards, mind maps, quizzes, mock tests, doubt solving, and personalized study planners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
